@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,20 +10,22 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/keyframes.css">
 </head>
+
 <body>
     <div class="back">
         <a href="index.html"><i class="fa fa-arrow-left"></i></a>
     </div>
-    
+
     <!-- definição/relatório -->
     <section class="report" id="report">
         <div class="max-width">
             <h2 class="title">Definição</h2>
             <div class="report-content">
                 <div class="column center">
-                    
+
                     <div class="box">
-                        <iframe title="modelagem_exercicio_03" width="800" height="450" src="media/works/exercicio_04.png" frameborder="0" allowFullScreen="true"></iframe>
+                        <iframe title="modelagem_exercicio_03" width="800" height="450"
+                            src="media/works/exercicio_04.png" frameborder="0" allowFullScreen="true"></iframe>
                     </div>
                     <br>
                     <p>Exercício proposto durante a mentoria, após as aulas de modelagem.</p>
@@ -33,49 +36,49 @@
             </div>
         </div>
     </section>
-    
+
     <!-- objetivo/requisitos -->
     <section class="objective" id="objective">
         <div class="max-width">
             <h2 class="title">Requisitos</h2>
             <div class="objective-content">
 
-                <div class="column left">                    
+                <div class="column left">
                     <ul>
                         <p><b>Tópicos</b></p>
-                        <br>                       
-                        <li>Um funcionário deve ter somente uma profissão.</li>                        
-                        <br>                         
+                        <br>
+                        <li>Um funcionário deve ter somente uma profissão.</li>
+                        <br>
                         <li>Um funcionário é designado para trabalhar em apenas um departamento.</li>
-                        <br>                        
+                        <br>
                         <li>Um departamento pode estar em diversas Filiais.</li>
                         <br>
-                        <li>Cada filial é situada em alguma unidade federativa do Brasil.</li>                            
+                        <li>Cada filial é situada em alguma unidade federativa do Brasil.</li>
                         <br>
                         <li>Cada unidade federativa pode ter mais de uma filial.</li>
 
                     </ul>
                 </div>
 
-                <div class="column right">                    
+                <div class="column right">
                     <ul>
                         <p><b>Campos</b></p>
-                        <br>                        
+                        <br>
                         <li>Do funcionário: Matricula, nome e salário.</li>
                         <br>
                         <li>Da profissão: código e descrição.</li>
-                        <br>                        
-                        <li>Do departamento: nome e a sigla do departamento.</li>                        
-                        <br>                        
-                        <li>Da filial: endereço e os telefones.</li>                        
-                        <br>                        
-                        <li>Da unidade federativa: sigla e o nome.</li>                        
+                        <br>
+                        <li>Do departamento: nome e a sigla do departamento.</li>
+                        <br>
+                        <li>Da filial: endereço e os telefones.</li>
+                        <br>
+                        <li>Da unidade federativa: sigla e o nome.</li>
                     </ul>
                 </div>
             </div>
     </section>
 
-    
+
     <!-- ETL e Modelagem -->
     <section class="modeling" id="modeling">
         <div class="max-width">
@@ -84,23 +87,42 @@
 
                 <div class="column left">
                     <div class="text"></div>
-                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta <span>BrModelo</span> solução open source baseada em java, na versão on premisse. Após analisar os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a <span>cardinalidade</span> para cada <span>relacionamento</span>.
-                    <br><br>
-                    <p>Entre as tabelas <span>Funcionário e Profissão</span>, foram geradas as seguintes <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que um funcionário terá uma única profissão e 0 para muitos (0:n), indicando que uma profissão pode ter nenhum ou vários funcionários.
-                    <br><br>
-                    <p>Entre as tabelas <span>Departamento e Funcionário</span>, foram geradas as seguintes <span>cardinalidades:</span> 0 para muitos (0:n), significando dizer que um departamento pode ter nenhum ou muitos funcionários e 1 para 1 (1:1), indicando que um funcionário só poder está alocado em um único departamento.
-                    <br><br>
-                    <p>Entre as tabelas <span>Departamento e Filial</span>, foram geradas as seguintes <span>cardinalidades:</span> 0 para muitos (0:n), indicando que um departamento pode estar em nenhuma ou muitas filiais e 1 para n (1:n), significando dizer que uma filial terá 1 ou muitos departamentos.
-                    <br><br>
-                    <p>Entre as tabelas <span>Filial e Unidade Federativa</span>, foram geradas as seguintes <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que uma filial está em uma única unidade federativa e 0 para muitos (0:n), indicando que uma unidade federativa pode ter nenhuma ou várias filiais.
-                    <br><br>
-                    <p>E por fim, entre as tabelas <span>Filial e Telefone</span>, foram geradas as seguintes <span>cardinalidades:</span> 0 para muitos (0:n), significando dizer que uma filial pode ter nenhum ou muitos telefones e 1 para 1 (1:1), indicando que um telefone só pode está alocado em uma única filial.
+                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta
+                        <span>BrModelo</span> solução open source baseada em java, na versão on premisse. Após analisar
+                        os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a
+                        <span>cardinalidade</span> para cada <span>relacionamento</span>.
+                        <br><br>
+                    <p>Entre as tabelas <span>Funcionário e Profissão</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que um funcionário terá uma
+                        única profissão e 0 para muitos (0:n), indicando que uma profissão pode ter nenhum ou vários
+                        funcionários.
+                        <br><br>
+                    <p>Entre as tabelas <span>Departamento e Funcionário</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 0 para muitos (0:n), significando dizer que um departamento pode
+                        ter nenhum ou muitos funcionários e 1 para 1 (1:1), indicando que um funcionário só poder está
+                        alocado em um único departamento.
+                        <br><br>
+                    <p>Entre as tabelas <span>Departamento e Filial</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 0 para muitos (0:n), indicando que um departamento pode estar em
+                        nenhuma ou muitas filiais e 1 para n (1:n), significando dizer que uma filial terá 1 ou muitos
+                        departamentos.
+                        <br><br>
+                    <p>Entre as tabelas <span>Filial e Unidade Federativa</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que uma filial está em uma única
+                        unidade federativa e 0 para muitos (0:n), indicando que uma unidade federativa pode ter nenhuma
+                        ou várias filiais.
+                        <br><br>
+                    <p>E por fim, entre as tabelas <span>Filial e Telefone</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 0 para muitos (0:n), significando dizer que uma filial pode ter
+                        nenhum ou muitos telefones e 1 para 1 (1:1), indicando que um telefone só pode está alocado em
+                        uma única filial.
 
                 </div>
 
                 <div class="column right">
                     <!-- <img src="media/works/modelagem_exercicio_04.png" alt="exercicio_04"> -->
-                    <iframe title="modelagem_exercicio_04" width="1080" height="720" src="media/works/modelagem_exercicio_04.png" frameborder="0" allowFullScreen="true"></iframe>
+                    <iframe title="modelagem_exercicio_04" width="1080" height="720"
+                        src="media/works/modelagem_exercicio_04.png" frameborder="0" allowFullScreen="true"></iframe>
                 </div>
 
             </div>
@@ -109,8 +131,10 @@
 
     <!--rodapé início-->
     <footer>
-        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span class="far fa-copyright"></span> 2024 Todos os direitos reservados.</span>
+        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span
+                class="far fa-copyright"></span>Todos os direitos reservados.</span>
     </footer>
 
 </body>
+
 </html>

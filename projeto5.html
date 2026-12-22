@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,30 +10,38 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/keyframes.css">
 </head>
+
 <body>
     <div class="back">
         <a href="index.html"><i class="fa fa-arrow-left"></i></a>
     </div>
-    
+
     <!-- relatório -->
     <section class="report" id="report">
         <div class="max-width">
             <h2 class="title">Ocorrências</h2>
             <div class="report-content">
                 <div class="column center">
-                    
+
                     <div class="box">
-                        <iframe title="Dash Ocorrências Conectividade" width="800" height="510" src="https://app.powerbi.com/view?r=eyJrIjoiN2M2Zjk0YTEtMGEwZC00Y2I4LWE3OWUtOTUwNjNjNjYzZTU1IiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9" frameborder="0" allowFullScreen="true"></iframe>
+                        <iframe title="Dash Ocorrências Conectividade" width="800" height="510"
+                            src="https://app.powerbi.com/view?r=eyJrIjoiN2M2Zjk0YTEtMGEwZC00Y2I4LWE3OWUtOTUwNjNjNjYzZTU1IiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9"
+                            frameborder="0" allowFullScreen="true"></iframe>
                     </div>
                     <br>
-                    <a href="https://app.powerbi.com/view?r=eyJrIjoiN2M2Zjk0YTEtMGEwZC00Y2I4LWE3OWUtOTUwNjNjNjYzZTU1IiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9"><p>Link do Relatório</p></a>
+                    <a
+                        href="https://app.powerbi.com/view?r=eyJrIjoiN2M2Zjk0YTEtMGEwZC00Y2I4LWE3OWUtOTUwNjNjNjYzZTU1IiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9">
+                        <p>Link do Relatório</p>
+                    </a>
                     <br>
-                    <p class="desc">Este relatório foi desenvolvido inteiramente com recursos nativos do Power BI, visando atender uma demanda pontual. Foi utilizada uma base de dados real, porém alterada para proteger os dados da fonte.</p>
+                    <p class="desc">Este relatório foi desenvolvido inteiramente com recursos nativos do Power BI,
+                        visando atender uma demanda pontual. Foi utilizada uma base de dados real, porém alterada para
+                        proteger os dados da fonte.</p>
                 </div>
             </div>
         </div>
     </section>
-    
+
     <!-- objetivo -->
     <section class="objective" id="objective">
         <div class="max-width">
@@ -43,7 +52,9 @@
                     <div class="text">O que foi pedido</div>
                     <ul>
                         <p>Página única</p>
-                        <li>Deve existir 3 segmentadores ("Ano", Mês e Tipo Unidade") para as métricas “Ocorrencias Ano Anterior" e "Ocorrencias Ano Atual", que permitirá ao gestor escolher por qual(is) segmentadores ele desejar analisar o relatório;</li>
+                        <li>Deve existir 3 segmentadores ("Ano", Mês e Tipo Unidade") para as métricas “Ocorrencias Ano
+                            Anterior" e "Ocorrencias Ano Atual", que permitirá ao gestor escolher por qual(is)
+                            segmentadores ele desejar analisar o relatório;</li>
                         <li>2 cards que exibam o total de Ocorrências do ano anterior e do ano atual;</li>
                         <li>Um visual com Total de ocorrências por distrito;</li>
                         <li>Um visual com Total de Ocorrências por tipo;</li>
@@ -72,7 +83,9 @@
 
                 <div class="column center">
                     <div class="text">Extraindo informações</div>
-                    <p>Por se tratar de uma base já conhecida a <span>análise exploratória</span> foi realizada de maneira rápida, porém com atenção aos requisitos estabelecidos, utilizando o visual de tabela e expressões DAX, para conhecer os dados.</span>.</p>
+                    <p>Por se tratar de uma base já conhecida a <span>análise exploratória</span> foi realizada de
+                        maneira rápida, porém com atenção aos requisitos estabelecidos, utilizando o visual de tabela e
+                        expressões DAX, para conhecer os dados.</span>.</p>
                 </div>
 
                 <div class="column left">
@@ -105,7 +118,7 @@
                                 0,
                             EmBranco
                     )
-                    </pre>                    
+                    </pre>
                 </div>
 
             </div>
@@ -120,8 +133,11 @@
 
                 <div class="column left">
                     <div class="text">Relacionamento entre as tabelas</div>
-                    <p>O processo de <span>ETL</span> deste projeto foi feito inteiramente em <span>Power Query</span> por se tratar de uma base cujo volume dados é bem resumido.
-                       Também foi criada, em linguagem M, uma tabela <span>dimensão calendário</span>, que possibilita centralizar as datas, permitindo melhor consistência nas análises ao trabalhar com funções de inteligência de tempo.</p>                    
+                    <p>O processo de <span>ETL</span> deste projeto foi feito inteiramente em <span>Power Query</span>
+                        por se tratar de uma base cujo volume dados é bem resumido.
+                        Também foi criada, em linguagem M, uma tabela <span>dimensão calendário</span>, que possibilita
+                        centralizar as datas, permitindo melhor consistência nas análises ao trabalhar com funções de
+                        inteligência de tempo.</p>
                 </div>
 
                 <div class="column right4">
@@ -134,8 +150,10 @@
 
     <!--rodapé início-->
     <footer>
-        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span class="far fa-copyright"></span> 2024 Todos os direitos reservados.</span>
+        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span
+                class="far fa-copyright"></span>Todos os direitos reservados.</span>
     </footer>
 
 </body>
+
 </html>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,30 +10,38 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/keyframes.css">
 </head>
+
 <body>
     <div class="back">
         <a href="index.html"><i class="fa fa-arrow-left"></i></a>
     </div>
-    
+
     <!-- relatório -->
     <section class="report" id="report">
         <div class="max-width">
             <h2 class="title">Instalações</h2>
             <div class="report-content">
                 <div class="column center">
-                    
+
                     <div class="box">
-                        <iframe title="Dash Instalações" width="800" height="510" src="https://app.powerbi.com/view?r=eyJrIjoiNzAwYjVjZTYtZmIyNy00NzI3LTg3MjctNTMyYmExOWJjMmFhIiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9" frameborder="0" allowFullScreen="true"></iframe>
+                        <iframe title="Dash Instalações" width="800" height="510"
+                            src="https://app.powerbi.com/view?r=eyJrIjoiNzAwYjVjZTYtZmIyNy00NzI3LTg3MjctNTMyYmExOWJjMmFhIiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9"
+                            frameborder="0" allowFullScreen="true"></iframe>
                     </div>
                     <br>
-                    <a href="https://app.powerbi.com/view?r=eyJrIjoiNzAwYjVjZTYtZmIyNy00NzI3LTg3MjctNTMyYmExOWJjMmFhIiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9"><p>Link do Relatório</p></a>
+                    <a
+                        href="https://app.powerbi.com/view?r=eyJrIjoiNzAwYjVjZTYtZmIyNy00NzI3LTg3MjctNTMyYmExOWJjMmFhIiwidCI6Ijc4NjQ1NjZhLTllMDYtNGJiOS05Yzg4LTQ1YTdkMTY3NmNjYyJ9">
+                        <p>Link do Relatório</p>
+                    </a>
                     <br>
-                    <p class="desc">Este relatório foi desenvolvido inteiramente com recursos nativos do Power BI, visando acompanhar o processo de Instalação dos links de internet. Foi utilizada uma base de dados real, porém alterada para proteger os dados da fonte.</p>
+                    <p class="desc">Este relatório foi desenvolvido inteiramente com recursos nativos do Power BI,
+                        visando acompanhar o processo de Instalação dos links de internet. Foi utilizada uma base de
+                        dados real, porém alterada para proteger os dados da fonte.</p>
                 </div>
             </div>
         </div>
     </section>
-    
+
     <!-- objetivo -->
     <section class="objective" id="objective">
         <div class="max-width">
@@ -43,8 +52,12 @@
                     <div class="text">Requisitos</div>
                     <ul>
                         <p>Página única</p>
-                        <li>Deve existir 1 segmentador ("Tipo de Unidade") para as métricas “Total Unidades", "Pausadas", "Não instalar", "Não iniciadas", ""Realizar Migração", "Migradas" que permitirá ao gerente de infraestrutura visualizar os dados por tipo de Unidade;</li>
-                        <li>6 cards que exibam: Total geral de unidades, Total de unidades pausadas, Total de unidades não instaladas, Total de unidades iniciadas, Total de unidades para realizar migração e Total de unidades migradas;</li>
+                        <li>Deve existir 1 segmentador ("Tipo de Unidade") para as métricas “Total Unidades",
+                            "Pausadas", "Não instalar", "Não iniciadas", ""Realizar Migração", "Migradas" que permitirá
+                            ao gerente de infraestrutura visualizar os dados por tipo de Unidade;</li>
+                        <li>6 cards que exibam: Total geral de unidades, Total de unidades pausadas, Total de unidades
+                            não instaladas, Total de unidades iniciadas, Total de unidades para realizar migração e
+                            Total de unidades migradas;</li>
                         <li>Um visual com Total de unidades por nível de atenção;</li>
                         <li>Um visual com a situação do cabeamento interno;</li>
                         <li>Um visual com o total de unidades que tiveram o equipamento da empresa instalado;</li>
@@ -73,7 +86,8 @@
 
                 <div class="column center">
                     <div class="text">Extraindo informações</div>
-                    <p>A <span>análise exploratória</span> foi realizada com a utilização de visuais de tabela e barras, bem como expressões DAX, para entendimento dos dados.</span>.</p>
+                    <p>A <span>análise exploratória</span> foi realizada com a utilização de visuais de tabela e barras,
+                        bem como expressões DAX, para entendimento dos dados.</span>.</p>
                 </div>
 
                 <div class="column left">
@@ -153,7 +167,7 @@
                                     0,
                                 EmBranco
                         )
-                    </pre>                    
+                    </pre>
                     <p>Medida do <span>Total de Unidades Migradas</span>:</p>
                     <pre>Migradas = 
                         VAR EMBRANCO =             
@@ -167,7 +181,7 @@
                                     0,
                                     EmBranco
                         )                        
-                    </pre>                    
+                    </pre>
                 </div>
 
             </div>
@@ -182,8 +196,11 @@
 
                 <div class="column left">
                     <div class="text">Relacionamento entre as tabelas</div>
-                    <p>O processo de <span>ETL</span> deste projeto foi feito inteiramente em <span>Power Query</span> por se tratar de uma base cujo volume dados é bem resumido.
-                       Também foi criada, em linguagem M, uma tabela <span>dimensão calendário</span>, que possibilita centralizar as datas, permitindo melhor consistência nas análises ao trabalhar com funções de inteligência de tempo.</p>                    
+                    <p>O processo de <span>ETL</span> deste projeto foi feito inteiramente em <span>Power Query</span>
+                        por se tratar de uma base cujo volume dados é bem resumido.
+                        Também foi criada, em linguagem M, uma tabela <span>dimensão calendário</span>, que possibilita
+                        centralizar as datas, permitindo melhor consistência nas análises ao trabalhar com funções de
+                        inteligência de tempo.</p>
                 </div>
 
                 <div class="column right4">
@@ -196,8 +213,10 @@
 
     <!--rodapé início-->
     <footer>
-        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span class="far fa-copyright"></span> 2024 Todos os direitos reservados.</span>
+        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span
+                class="far fa-copyright"></span>Todos os direitos reservados.</span>
     </footer>
 
 </body>
+
 </html>

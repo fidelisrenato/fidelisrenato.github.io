@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,20 +10,22 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/keyframes.css">
 </head>
+
 <body>
     <div class="back">
         <a href="index.html"><i class="fa fa-arrow-left"></i></a>
     </div>
-    
+
     <!-- definição/relatório -->
     <section class="report" id="report">
         <div class="max-width">
             <h2 class="title">Definição</h2>
             <div class="report-content">
                 <div class="column center">
-                    
+
                     <div class="box">
-                        <iframe title="exercicio_05" width="800" height="450" src="media/works/exercicio_05.png" frameborder="0" allowFullScreen="true"></iframe>
+                        <iframe title="exercicio_05" width="800" height="450" src="media/works/exercicio_05.png"
+                            frameborder="0" allowFullScreen="true"></iframe>
                     </div>
                     <br>
                     <p>Exercício proposto durante a mentoria, após as aulas de modelagem.</p>
@@ -33,47 +36,49 @@
             </div>
         </div>
     </section>
-    
+
     <!-- objetivo/requisitos -->
     <section class="objective" id="objective">
         <div class="max-width">
             <h2 class="title">Requisitos</h2>
             <div class="objective-content">
 
-                <div class="column left">                    
+                <div class="column left">
                     <ul>
                         <p><b>Tópicos</b></p>
-                        <br>                       
-                        <li>Os filmes devem ser locados por clientes previamente cadastrados.</li>                        
-                        <br>                         
+                        <br>
+                        <li>Os filmes devem ser locados por clientes previamente cadastrados.</li>
+                        <br>
                         <li>O cliente pode locar quantos filmes quiser.</li>
-                        <br>                        
+                        <br>
                         <li>O filme pertence a uma determinada categoria (Drama, Ação, Aventura, etc.)</li>
                         <br>
                         <li>Os filmes são gravados em mídias que possuem um código de identificação.</li>
                         <br>
                         <li>Um filme pode ser gravado em várias mídias, mas uma mídia só pode conter um filme.</li>
                         <br>
-                        <li>Cada mídia pode estar locada para no máximo uma pessoa em um determinado tempo, mas uma pessoa pode alugar diversas mídias.</li>
+                        <li>Cada mídia pode estar locada para no máximo uma pessoa em um determinado tempo, mas uma
+                            pessoa pode alugar diversas mídias.</li>
                         <br>
-                        <li>Em uma locação pode haver várias mídias assim como uma mídia pode estar em várias locações.</li>
+                        <li>Em uma locação pode haver várias mídias assim como uma mídia pode estar em várias locações.
+                        </li>
                         <br>
 
                     </ul>
                 </div>
 
-                <div class="column right">                    
+                <div class="column right">
                     <ul>
                         <p><b>Campos</b></p>
-                        <br>                        
+                        <br>
                         <li>Para este exemplo não há campos a serem considerados.</li>
-                        <br>                        
+                        <br>
                     </ul>
                 </div>
             </div>
     </section>
 
-    
+
     <!-- ETL e Modelagem -->
     <section class="modeling" id="modeling">
         <div class="max-width">
@@ -82,23 +87,40 @@
 
                 <div class="column left">
                     <div class="text"></div>
-                    <p>Conforme proposto na definição, este DER possui apenas Entidades com seus respectivos relacionamentos, bem como, as cardinalidades mínima e máxima para cada relacionamento.
-                    <br><br>
-                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta <span>BrModelo</span> solução open source baseada em java, na versão on premisse. Após analisar os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a <span>cardinalidade</span> para cada <span>relacionamento</span>.
-                    <br><br>
-                    <p>Entre as tabelas <span>Cliente e Locação</span>, foram geradas as seguintes <span>cardinalidades:</span> 0 para n (0:n), significando dizer que um cliente pode realizar nenhuma ou várias locações e 1 para 1 (1:1), indicando que uma locação pertence exclusivamente a um cliente.
-                    <br><br>
-                    <p>Entre as tabelas <span>Locação e Midia</span>, foram geradas as seguintes <span>cardinalidades:</span> 1 para n (1:n), significando dizer que uma locação pode conter uma ou várias mídias e 0 para muitos (0:n), indicando que uma mídia pode estar em nenhuma ou várias locações.
-                    <br><br>
-                    <p>Entre as tabelas <span>Mídia e Filme</span>, foram geradas as seguintes <span>cardinalidades:</span>  1 para n (1:1), significando dizer que uma mídia conterá um único filme e 0 para muitos (0:n), indicando que um filme pode ser gravado em nenhuma ou várias mídias.
-                    <br><br>
-                    <p>Entre as tabelas <span>Filme e Categoria</span>, foram geradas as seguintes <span>cardinalidades:</span>  1 para n (1:1), significando dizer que um filme pertence a uma única categoria e 0 para muitos (0:n), indicando que uma categoria pode ter nenhum ou vários filmes.
-                    
+                    <p>Conforme proposto na definição, este DER possui apenas Entidades com seus respectivos
+                        relacionamentos, bem como, as cardinalidades mínima e máxima para cada relacionamento.
+                        <br><br>
+                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta
+                        <span>BrModelo</span> solução open source baseada em java, na versão on premisse. Após analisar
+                        os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a
+                        <span>cardinalidade</span> para cada <span>relacionamento</span>.
+                        <br><br>
+                    <p>Entre as tabelas <span>Cliente e Locação</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 0 para n (0:n), significando dizer que um cliente pode realizar
+                        nenhuma ou várias locações e 1 para 1 (1:1), indicando que uma locação pertence exclusivamente a
+                        um cliente.
+                        <br><br>
+                    <p>Entre as tabelas <span>Locação e Midia</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para n (1:n), significando dizer que uma locação pode conter uma
+                        ou várias mídias e 0 para muitos (0:n), indicando que uma mídia pode estar em nenhuma ou várias
+                        locações.
+                        <br><br>
+                    <p>Entre as tabelas <span>Mídia e Filme</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para n (1:1), significando dizer que uma mídia conterá um único
+                        filme e 0 para muitos (0:n), indicando que um filme pode ser gravado em nenhuma ou várias
+                        mídias.
+                        <br><br>
+                    <p>Entre as tabelas <span>Filme e Categoria</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para n (1:1), significando dizer que um filme pertence a uma
+                        única categoria e 0 para muitos (0:n), indicando que uma categoria pode ter nenhum ou vários
+                        filmes.
+
                 </div>
 
                 <div class="column right">
                     <!-- <img src="media/works/modelagem_exercicio_05.png" alt="exercicio_05">-->
-                    <iframe title="exercicio_05" width="1080" height="650" src="media/works/modelagem_exercicio_05.png" frameborder="0" allowFullScreen="true"></iframe>
+                    <iframe title="exercicio_05" width="1080" height="650" src="media/works/modelagem_exercicio_05.png"
+                        frameborder="0" allowFullScreen="true"></iframe>
                 </div>
 
             </div>
@@ -107,8 +129,10 @@
 
     <!--rodapé início-->
     <footer>
-        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span class="far fa-copyright"></span> 2024 Todos os direitos reservados.</span>
+        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span
+                class="far fa-copyright"></span>Todos os direitos reservados.</span>
     </footer>
 
 </body>
+
 </html>

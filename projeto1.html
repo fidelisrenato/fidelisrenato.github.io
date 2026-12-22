@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,20 +10,22 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/keyframes.css">
 </head>
+
 <body>
     <div class="back">
         <a href="index.html"><i class="fa fa-arrow-left"></i></a>
     </div>
-    
+
     <!-- definição/relatório -->
     <section class="report" id="report">
         <div class="max-width">
             <h2 class="title">Definição</h2>
             <div class="report-content">
                 <div class="column center">
-                    
+
                     <div class="box">
-                        <iframe title="modelagem_exercicio_03" width="800" height="450" src="media/works/exercicio_03.png" frameborder="0" allowFullScreen="true"></iframe>
+                        <iframe title="modelagem_exercicio_03" width="800" height="450"
+                            src="media/works/exercicio_03.png" frameborder="0" allowFullScreen="true"></iframe>
                     </div>
                     <br>
                     <p>Exercício proposto durante a mentoria, após as aulas de modelagem.</p>
@@ -33,42 +36,42 @@
             </div>
         </div>
     </section>
-    
+
     <!-- objetivo/requisitos -->
     <section class="objective" id="objective">
         <div class="max-width">
             <h2 class="title">Requisitos</h2>
             <div class="objective-content">
 
-                <div class="column left">                    
+                <div class="column left">
                     <ul>
                         <p><b>Tópicos</b></p>
-                        <br>                       
-                        <li>Os livros são escritos por pelo menos um autor.</li>                        
-                        <br>                         
+                        <br>
+                        <li>Os livros são escritos por pelo menos um autor.</li>
+                        <br>
                         <li>Um autor pode escrever vários livros.</li>
-                        <br>                        
+                        <br>
                         <li>Um livro é publicado por apenas uma editora.</li>
                         <br>
 
                     </ul>
                 </div>
 
-                <div class="column right">                    
+                <div class="column right">
                     <ul>
                         <p><b>Campos</b></p>
-                        <br>                        
+                        <br>
                         <li>Dos livros: título, código ISBN, número e ano da edição.</li>
                         <br>
                         <li>Dos autores: código, nome, data nascimento, país de origem, titulação</li>
-                        <br>                        
-                        <li>Das editoras: nome, cidade, UF, e-mail e todos os telefones de contato.</li>                        
+                        <br>
+                        <li>Das editoras: nome, cidade, UF, e-mail e todos os telefones de contato.</li>
                     </ul>
                 </div>
             </div>
     </section>
 
-    
+
     <!-- ETL e Modelagem -->
     <section class="modeling" id="modeling">
         <div class="max-width">
@@ -77,15 +80,29 @@
 
                 <div class="column left">
                     <div class="text"></div>
-                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta <span>BrModelo</span>, solução open source baseada em java, na versão on premisse. Após analisar os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a <span>cardinalidade</span> para cada <span>relacionamento</span>.
-                    <br><br>                    
-                    <p>Entre as tabelas <span>Livro e Autor</span>, foram geradas as seguintes <span>cardinalidades:</span> 1 para muitos (1:n), significando dizer que um livro pode ser escrito por um ou vários autores e 0 para muitos (0:n), indicando que um autor pode escrever nenhum ou vários livros.                       
-                    <br><br>
-                    <p>Entre as tabelas <span>Livro e Editora</span>, foram geradas as seguintes <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que um livro poderá ser editado por uma única editora e 0 para muitos (0:n), indicando que uma editora poderá editar nenhum ou vários livros.                       
-                    <br><br>
-                    <p>Entre as tabelas <span>Editora e Telefone</span>, foram geradas as seguintes <span>cardinalidades:</span> 0 para n (0:n), significando dizer que uma editora poderá ter nenhum ou vários telefones e 1 para 1 (1:1), indicando que um telefone pertence a apenas uma editora. 
-                    <br><br>
-                    <p>O atributo telefone, presente na imagem da seção de definição, por ser multivalorado, recebeu a aplicação da 1FN que em um processo de normalização dos dados determina que atributos compostos e multivalorados sejam eliminados.
+                    <p>O processo de <span>modelagem</span> deste projeto foi realizado utilizando a ferramenta
+                        <span>BrModelo</span>, solução open source baseada em java, na versão on premisse. Após analisar
+                        os requisitos propostos, foi realizado o mapeamento das tabelas, bem como, definida a
+                        <span>cardinalidade</span> para cada <span>relacionamento</span>.
+                        <br><br>
+                    <p>Entre as tabelas <span>Livro e Autor</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para muitos (1:n), significando dizer que um livro pode ser
+                        escrito por um ou vários autores e 0 para muitos (0:n), indicando que um autor pode escrever
+                        nenhum ou vários livros.
+                        <br><br>
+                    <p>Entre as tabelas <span>Livro e Editora</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 1 para 1 (1:1), significando dizer que um livro poderá ser editado
+                        por uma única editora e 0 para muitos (0:n), indicando que uma editora poderá editar nenhum ou
+                        vários livros.
+                        <br><br>
+                    <p>Entre as tabelas <span>Editora e Telefone</span>, foram geradas as seguintes
+                        <span>cardinalidades:</span> 0 para n (0:n), significando dizer que uma editora poderá ter
+                        nenhum ou vários telefones e 1 para 1 (1:1), indicando que um telefone pertence a apenas uma
+                        editora.
+                        <br><br>
+                    <p>O atributo telefone, presente na imagem da seção de definição, por ser multivalorado, recebeu a
+                        aplicação da 1FN que em um processo de normalização dos dados determina que atributos compostos
+                        e multivalorados sejam eliminados.
 
                 </div>
 
@@ -99,8 +116,10 @@
 
     <!--rodapé início-->
     <footer>
-        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span class="far fa-copyright"></span> 2024 Todos os direitos reservados.</span>
+        <span>Criado por <a href="https://github.com/fidelisrenato" target="_blank">Renato Fidelis</a> | <span
+                class="far fa-copyright"></span>Todos os direitos reservados.</span>
     </footer>
 
 </body>
+
 </html>
